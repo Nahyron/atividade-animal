@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #gatu,
+        #g {
+            position: fixed;
+            right: 50%;
+            
+
+        }
+
+        
+
+
+        .gt {
+            width: 200px;
+            
+        }
+
+        #cacholo,
+        #c {
+            position: fixed;
+            left: 0%;
+        }
+
+        .dg {
+            width: 200px;
+        }
+
+        #passarinho,
+        #p {
+            position: fixed;
+            right: 0%;
+        }
+
+        .pa{
+            width: 200px;
+        }
+
+        img:hover{
+            scale: 1.5;
+            z-index: 1;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <br>
+    <button onclick="cachorro()" id="c">Visualizar Cachorro</button>
+    <br>
+    
+    <button onclick="gato()" id="g">Visualizar gato</button>
+    <br>
+    
+    <button onclick="passaro()" id="p">Visualizar Pássaro</button>
+    <br><br>
+
+
+    <div id="cacholo">
+
+    </div>
+
+
+    <div id="gatu">
+
+    </div>
+
+
+
+    <div id="passarinho">
+
+    </div>
+
+    <script>
+        function gato() {
+            let gato = document.getElementById("gatu").innerHTML = "<img src='_imagens/gatoLaught.png' alt='imagem' class= 'gt'>";
+        }
+
+        function cachorro() {
+            let dog = document.getElementById("cacholo").innerHTML = "<img src='_imagens/cachorroChupetao.png' alt='imagem' class= 'dg'>"
+        }
+
+        function passaro() {
+            let passaro = document.getElementById("passarinho").innerHTML = "<img src='_imagens/passarinhiPiuPiu.png' alt='imagem' class= 'pa' >"
+        }
+    </script>
+
+</body>
+
+</html>
